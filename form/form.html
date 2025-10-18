@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+</head>
+<body>
+  <form action="./data.html" method="post">
+    <fieldset>
+      <legend>register</legend>
+      <label for="text">user<u>N</u>ame:</label>
+      <input id="text" type="text"  name="uName" pattern="[a-z]{5}" tabindex="1" accesskey="d" size="100"> <br>
+      
+      <label for="">password:</label>
+      <input type="password" name="uPass" placeholder="enter your password" pattern="[a-z0-9]{8}" required>
+      <br>
+      
+      <label for="">Email:</label>
+      <input type="email" name="" id=""><br>
+
+      <input type="color" name="" id=""><br>
+      <input type="number" name="" id=""  max="10" min="2" tabindex="2" ><br>
+  
+      <input type="radio" name="rad" value="male" id="" checked> <label for="">male</label>
+      <input type="radio" name="rad" id="" value="female"> <label for="">female</label>
+  
+  
+      <h3>Skills</h3>
+      <input type="checkbox" name="skills1" value="html"><label for="">HTML</label>
+      <input type="checkbox" name="skills2" value="css" checked><label for="">css</label>
+      <input type="checkbox" name="skills3" value="js"><label for="">js</label>
+      <br>
+      <input type="date">
+  
+      <br>
+      <textarea name="" id="" rows="5" cols="68"></textarea><br>
+      <!-- <select name="country" multiple size="2"> -->
+      <select name="tech">
+        <optgroup label="Front">
+          <option value="">HTML</option>
+          <option value="">CSS</option>
+          <option value="">JS</option>
+        </optgroup>
+        <optgroup label="back" disabled>
+          <option value="">NodeJS</option>
+          <option value="" disabled>MongoDB</option>
+        </optgroup>
+      </select>
+      <input type="submit" value="send data">
+      <input type="reset" value="reset data">
+    </fieldset>
+
+  </form>
+</body>
+</html>
